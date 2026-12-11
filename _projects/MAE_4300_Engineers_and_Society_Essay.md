@@ -2,7 +2,6 @@
 layout: project
 title: "Boeing 737 MAX: A Holistic Analysis"
 description: "An exploration of the technical, social, and ethical factors behind the Boeing 737 MAX crisis."
-technologies: ["Engineering Ethics", "Sociotechnical Analysis", "Aviation Safety"]
 ---
 
 *MAE 4300: Engineers and Society — Final Portfolio Project*
