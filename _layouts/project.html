@@ -4,12 +4,27 @@ layout: default
 
 <h1>{{ page.title }}</h1>
 
-<p><img src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}" class="project-image" /></p>
+{% if page.description %}
+    <p class="project-description">{{ page.description }}</p>
+{% endif %}
 
-{{ content }}
+{% if page.image %}
+    <p>
+        <img src="{{ page.image | relative_url }}"
+             alt="{{ page.imagealt }}"
+             class="project-image" />
+    </p>
+{% endif %}
 
-<p><strong>Technologies Used</strong>: {{ page.technologies | join: ", " }}</p>
+{{ content | markdownify }}
 
-<a href={{ "/projects/" | relative_url }} class="back-arrow">
+{% if page.technologies and page.technologies.size > 0 %}
+    <p>
+        <strong>Technologies Used:</strong>
+        {{ page.technologies | join: ", " }}
+    </p>
+{% endif %}
+
+<a href="{{ '/projects/' | relative_url }}" class="back-arrow">
     <i class="bi bi-arrow-left-circle-fill"></i> Back to Projects
 </a>
