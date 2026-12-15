@@ -1,0 +1,24 @@
+---
+layout: project
+title: "Wind Turbine Design and Testing"
+description: "Aerodynamic design, CAD modeling, and experimental testing of a 3D-printed wind turbine blade to maximize shaft power."
+---
+
+*MAE 4272: Fluids and Heat Transfer Laboratory — Final Project*
+
+For this project, my team designed and tested a
+three-bladed wind turbine to maximize shaft power at
+a target wind speed of 4.78 m/s.
+
+Using a NACA 4412 airfoil, we developed a tapered and
+twisted blade geometry in Autodesk Fusion 360, accounting
+for aerodynamic performance, structural integrity, and
+manufacturing constraints.
+
+Wind tunnel testing demonstrated a maximum measured
+shaft power of 2.17 W and approximately 3.5 times the
+maximum power of a reference blade at 4.50 m/s.
+We also investigated premature stall and the limitations
+of aerodynamic modeling at low Reynolds numbers.
+
+[View the full project report (PDF)]({{ "/assets/Final_Report_MAE_4272.pdf" | relative_url }})
