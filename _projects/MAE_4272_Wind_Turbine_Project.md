@@ -44,7 +44,7 @@ We conducted wind tunnel testing at 4.50, 4.78, and 5.50 m/s, varying the applie
 
 ## <span style="color:#A7BADB;">My Contribution</span>
 
-[Briefly describe your individual contributions to the design, modeling, testing, and analysis.]
+While the design process was highly collaborative, my primary contributions focused on experimental planning, testing, and quality assurance. I played a significant role in developing the experimental protocol and conducting wind tunnel tests, systematically increasing and decreasing wind speeds to evaluate turbine performance under varying operating conditions. 
 
 ---
 
