@@ -1,89 +1,53 @@
 
 ---
 layout: project
-title: "Wind Turbine Blade Design and Testing"
-description: "Aerodynamic design, CAD modeling, and experimental validation of a 3D-printed wind turbine rotor."
+title: "Wind Turbine Blade Design and Testing – MAE 4272"
+description: "Aerodynamic design, CAD modeling, and experimental testing of a 3D-printed wind turbine."
+technologies: ["Autodesk Fusion 360", "3D Printing", "Aerodynamic Analysis", "Wind Tunnel Testing"]
+image: /assets/blade_cad.png
 ---
 
-*MAE 4272: Fluids and Heat Transfer Laboratory — Final Project*
+## <span style="color:#A7BADB;">Project Overview</span>
 
-**Skills:** Aerodynamic Design · Autodesk Fusion 360 · 3D Printing · Experimental Testing · Data Analysis · Fluid Mechanics
+For my class **MAE 4272: Fluids and Heat Transfer Laboratory**, my team designed and tested a three-bladed wind turbine to maximize shaft power. Using a provided Weibull wind velocity distribution, we selected a design wind speed of **4.78 m/s** and a target rotational speed of **1,300 RPM**.
 
-## Project Overview
+---
 
-Our three-person team designed, manufactured, and tested a three-bladed wind turbine to maximize shaft power under specified wind conditions.
+## <span style="color:#A7BADB;">Design Process</span>
 
-Using a Weibull wind velocity distribution, we identified 4.78 m/s as the most probable wind speed and selected a target rotational speed of 1,300 RPM.
+We selected a **NACA 4412 airfoil** and calculated blade chord and pitch at 20 radial stations. Using Autodesk Fusion 360, we developed a tapered and twisted blade geometry to balance aerodynamic performance, structural integrity, and manufacturing constraints. The final 6-inch blade was manufactured using 3D printing.
 
-Our final design achieved:
+<img src="{{ '/assets/blade_cad.png' | relative_url }}"
+     alt="Final wind turbine blade CAD model"
+     class="project-image">
 
-- **3.5×** the maximum measured shaft power of the reference blade at 4.50 m/s.
-- **2.17 W** maximum measured shaft power at 5.50 m/s.
-- **1.80 W** maximum measured shaft power at the design wind speed.
+*Final CAD model of the tapered and twisted blade.*
 
-<figure>
-  <img src="{{ '/assets/weibull_plot.png' | relative_url }}" alt="Weibull wind velocity distribution identifying the target wind speed" style="width:100%;">
-  <figcaption><em>Figure 1. Weibull distribution used to identify the design wind speed of 4.78 m/s.</em></figcaption>
-</figure>
+---
 
-## Design Process
+## <span style="color:#A7BADB;">Testing and Results</span>
 
-We selected the NACA 4412 airfoil for its favorable lift-to-drag characteristics and the availability of aerodynamic performance data.
+We conducted wind tunnel testing at 4.50, 4.78, and 5.50 m/s, varying the applied brake torque and analyzing shaft power as a function of rotational speed. Our design achieved a maximum measured power of **2.17 W** and produced **3.5 times the maximum measured power of the reference blade** at 4.50 m/s. Premature stall prevented us from reaching the intended rotational speed, highlighting limitations in our low-Reynolds-number aerodynamic model.
 
-Using aerodynamic calculations at 20 radial stations, we developed a tapered and twisted blade geometry in Autodesk Fusion 360.
+<img src="{{ '/assets/power_overlay.png' | relative_url }}"
+     alt="Experimental power curves"
+     class="project-image">
 
-Key design decisions included:
+*Measured shaft power at three wind speeds.*
 
-- Tapering the chord from 44 mm at the root to 25 mm at the tip to balance structural integrity and aerodynamic loading.
-- Varying blade pitch from 27.1° to −1.6° to achieve a target angle of attack of 9° at the intended operating condition.
-- Performing a preliminary root bending stress analysis.
-- Incorporating manufacturing, shaft mounting, and wind tunnel dimensional constraints into the CAD model.
+<img src="{{ '/assets/blade_comparison.png' | relative_url }}"
+     alt="Performance comparison with reference blade"
+     class="project-image">
 
-The final blade featured a 6-inch aerodynamic span and was manufactured using 3D printing.
+*Performance comparison against the reference blade at 4.50 m/s.*
 
-<figure>
-  <img src="{{ '/assets/blade_cad.png' | relative_url }}" alt="Fusion 360 CAD model of the tapered wind turbine blade" style="width:100%;">
-  <figcaption><em>Figure 2. Final CAD geometry showing the tapered blade and 6-inch aerodynamic span.</em></figcaption>
-</figure>
+---
 
-## Experimental Testing
+## <span style="color:#A7BADB;">My Contribution</span>
 
-We evaluated the turbine in a wind tunnel at three wind speeds: 4.50, 4.78, and 5.50 m/s.
-
-At each wind speed, we incrementally increased the torque brake load and recorded steady-state rotational speeds. Shaft power was determined from torque and angular velocity.
-
-We generated experimental power curves to evaluate peak power output, stall behavior, and performance relative to a reference blade.
-
-<figure>
-  <img src="{{ '/assets/power_overlay.png' | relative_url }}" alt="Experimental shaft power curves at three wind speeds" style="width:100%;">
-  <figcaption><em>Figure 3. Measured shaft power as a function of rotational speed at three wind velocities.</em></figcaption>
-</figure>
-
-## Results and Engineering Insights
-
-| Wind Speed | Maximum Measured Shaft Power |
-| --- | --- |
-| 4.50 m/s | 1.33 W |
-| 4.78 m/s | 1.80 W |
-| 5.50 m/s | 2.17 W |
-
-At 4.50 m/s, our blade increased maximum measured shaft power from approximately 0.38 W to 1.33 W, representing a 250% improvement over the reference blade.
-
-<figure>
-  <img src="{{ '/assets/blade_comparison.png' | relative_url }}" alt="Performance comparison between our blade and the reference blade" style="width:100%;">
-  <figcaption><em>Figure 4. Experimental comparison demonstrating 3.5 times the maximum measured shaft power of the reference blade.</em></figcaption>
-</figure>
-
-Although the design substantially improved power generation, premature aerodynamic stall prevented the turbine from reaching its intended rotational speed of 1,300 RPM.
-
-The discrepancy between predicted and experimental performance highlighted the limitations of aerodynamic modeling at low Reynolds numbers. Future iterations would investigate lower angles of attack, alternative airfoils, and improved blade chord distributions.
-
-## My Contribution
-
-[Describe your specific contributions to the aerodynamic calculations, CAD modeling, structural analysis, experimental testing, or data analysis.]
-
-This project provided practical experience in translating aerodynamic theory into a manufacturable design, experimentally evaluating performance, and identifying opportunities for further optimization.
+[Briefly describe your individual contributions to the design, modeling, testing, and analysis.]
 
 ---
 
 [View the full project report (PDF)]({{ "/assets/Final_Report_MAE_4272.pdf" | relative_url }})
+
